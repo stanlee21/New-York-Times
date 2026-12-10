@@ -2089,11 +2089,9 @@ small {
   margin-bottom: 30px;
 }
 
-.site-footer .footer-logo {
-  height: 50px;
-  width: auto;
-  display: block;
-  margin-bottom: 25px;
+.site-footer .footer-title {
+  font-family: UnifrakturMaguntia, serif;
+  font-size: 28px;
 }
 
 .site-footer .footer-links {
