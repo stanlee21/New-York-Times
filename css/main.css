@@ -43,10 +43,17 @@ video {
 }
 
 .search-btn {
-  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
   border: none;
-  font-size: 2px;
+  background: none;
   cursor: pointer;
+}
+
+.search-btn .material-symbols-outlined {
+  font-size: 24px;
   color: #121212;
 }
 
@@ -101,8 +108,10 @@ video {
   color: #333;
 }
 
-.masthead-title img {
-  width: 450px;
+.masthead-title h1 {
+  font-family: "UnifrakturMaguntia", serif;
+  font-size: 50px;
+  font-weight: 400;
 }
 
 .main-nav {
